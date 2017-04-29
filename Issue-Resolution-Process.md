@@ -10,7 +10,3 @@ Editorial collaboration takes place primarily in this repository on GitHub. When
 1. Once a pull request is labelled "Ready for Review", the editors have 72 hours to provide feedback or indicate approval or ambivalence.
 1. If necessary, the pull request may be labelled as "More Time Needed".
 1. A pull request may be merged when all editors have responded with 👍/+1, or after 72 hours have passed and a majority of editors have responded with 👍/+1, and no editors have responded with 👎/-1. 
-
-Note: There are still open questions regarding:
-1. The need for full editorial agreement/ambivalence before moving forward with a pull request.
-1. The process following a pull request being labelled "More Time Needed".
