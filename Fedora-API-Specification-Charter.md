@@ -15,9 +15,12 @@ The editorial team shall consist of no more than five members, representing key 
 The editorial team represents various constituencies, but is accountable to the Fedora Leadership Group (FLG).
 
 If the number of editors drops below five, the editors may nominate additional editors. All current editors must agree before an invitation is issued; Fedora Steering Group (FSG), acting on behalf of Fedora Leaders, must confirm any nominations before they take effect. Editors will choose from participants within the community and/or experts willing to lend their knowledge and experience to new specifications. Opportunities to better the gender, race, and age balance of the existing editorial team will also be a consideration.
+
 Editors must agree to all of the processes set out in this document, including attendance at meetings, and to the publishing of the specification under a CC-BY license. They are responsible for confirming that these conditions are also acceptable to their employer, where applicable.
 It is not expected that every editor comment on every issue, though they should make every effort to do so.
+
 Editors are expected to serve one-year terms, and to step down or renew after one year.  Editors may be dismissed from work on a specification, or the editorial group altogether, for lack of participation or lack of consensual progress with the larger group.
+
 The initial editorial team has been consensually appointed by the FSG:
 * Ben Armintor
 * Esmé Cowles
