@@ -19,8 +19,4 @@ How does a client suggest a path? Ingest clients vs read clients
 * if a POST or PUT with `message/external-body` is received by an implementation that does not support it, the implementation should respond with HTTP 415 (per https://www.ietf.org/archive/id/draft-wilde-accept-post-03.txt)
 
 ### Open Questions
-* Should the client be able to retrieve the original reference to the external content?  If so, how?
-* * Content-Location header
-* How can a server advertise the acceptance of message/external-body?
-* * Accept-Post for LDP-C
-* Can we reasonably require the other header behaviors for non-file URIs? Can we require that the proxied URI support them in HEAD and return 4xx on update if not?
+* #113
