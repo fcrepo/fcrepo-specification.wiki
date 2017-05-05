@@ -19,4 +19,4 @@ How does a client suggest a path? Ingest clients vs read clients
 * if a POST or PUT with `message/external-body` is received by an implementation that does not support it, the implementation should respond with HTTP 415 (per https://www.ietf.org/archive/id/draft-wilde-accept-post-03.txt)
 
 ### Open Questions
-* #113
+* [#113](https://github.com/fcrepo/fcrepo-specification/issues/113)
