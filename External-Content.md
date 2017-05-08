@@ -12,7 +12,7 @@ How does a client suggest a path? Ingest clients vs read clients
 ### Proposal
 * The client sends an empty PUT or POST request with `Content-Type: message/external-body` with the `access-type` parameter of either `url` or `local-file`.
 * As per RFC2017, the request should include a second `Content-type` value of the referenced content's type
-* The server's obligations for the created LDP-NR are the same as if the bytes had been uploaded.  For example, when the client performs a HEAD request on the resource, the server must respond with the Digest/Content-Size/Last-Modified/etc. headers it would include for an internally-managed binary.
+* The server's obligations for the created LDP-NR are the same as if the bytes had been uploaded.  For example, when the client performs a HEAD request on the resource, the server must respond with the ETag/Digest/Content-Size/Last-Modified/etc. headers it would include for an internally-managed binary. If the server cannot fulfill those obligation for the proffered URL reference, it should return a 4xx status.
 * The client retrieves the bytes from the server as if the bytes had been uploaded.
 * Responses should include a `Content-Location` header with the URI of the referenced content.
 * LDP-C that allow creation of LDP-NR with `message/external-body` should advertise it in `Accept-Post`
