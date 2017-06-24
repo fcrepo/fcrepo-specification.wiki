@@ -3,9 +3,9 @@
 The objective of this charter is to institute a Fedora API Specification editorial team in order to establish and maintain the Fedora API Specification.
 
 This specification will:
-1. Define the characteristics and expectations of client/Fedora interactions
+1. Define the characteristics and expectations of how clients interact with Fedora implementations
 1. Define such interactions such that an implementation’s conformance is testable 
-1. Enable interoperability by striving to minimize the need for modifications to client applications in order to run on different implementations of the Fedora API specification
+1. Enable interoperability by striving to minimize the need for modifications to client applications in order to work with different implementations of the Fedora API specification
 
 The Fedora API Specification editors are responsible for facilitating discussions across the Fedora community, ensuring those discussions are captured as use cases, and reflecting those use cases into new and revised specifications for the community to implement. This process is intended to be as transparent as possible. This document exists to further that intention by defining the Fedora API Specification editorial process and the responsibilities and expectations of the editorial team.
 
