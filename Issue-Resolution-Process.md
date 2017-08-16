@@ -10,4 +10,4 @@ Editorial collaboration takes place primarily in this repository on GitHub. When
 1. Once a pull request is labelled "Ready for Review", the editors have 72 hours to provide feedback or indicate approval or ambivalence.
 1. If necessary, the pull request may be labelled as "More Time Needed".
 1. A pull request may be merged when all editors have responded with 👍/+1, or after 72 hours have passed and a majority of editors have responded with 👍/+1, and no editors have responded with 👎/-1. 
-1. Minor updates, such as those that affect only syntax, whitespace, grammar, fix typos, etc. may be merged when a majority of editors have responded with 👍/+1, and no editors have responded with 👎/-1, without waiting for 72 hours.
+1. Minor updates, such as those that affect only whitespace, grammar, and fix typos may be merged when a majority of editors have responded with 👍/+1, and no editors have responded with 👎/-1, without waiting for 72 hours.
