@@ -2,5 +2,5 @@
 * [Cavendish](https://github.com/cavendish-ldp/cavendish/)
 * [Derby](https://github.com/fcrepo4-labs/derby/)
 * [Lambdora](https://github.com/duraspace/lambdora/)
-* Trellis
+* [Trellis](https://github.com/trellis-ldp/trellis/)
 * [Trilpy](https://github.com/zimeon/trilpy/)
