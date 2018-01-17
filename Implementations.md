@@ -2,5 +2,5 @@
 * [Cavendish](https://github.com/cavendish-ldp/cavendish)
 * Derby
 * Lambdora
-* Trellis
+* [Trellis](https://github.com/trellis-ldp/trellis)
 * Trilpy
